@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seomagicianph06-bot.github.io/launch-centers-77990/sitemap.xml
